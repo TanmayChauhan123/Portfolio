@@ -35,7 +35,7 @@
         ]
       }
     </script>
-    <link rel="icon" type="image/jpeg" href="./img.jpeg" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -1341,8 +1341,14 @@
         }
       }
       #pre > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
         text-align: center;
+        width: 100%;
       }
+
       #pre .loader-photo {
         display: block;
         width: 55px;
@@ -1350,6 +1356,7 @@
         object-fit: cover;
         object-position: center;
         border-radius: 50%;
+        margin: 0 auto;
         border: 2px solid var(--a);
         box-shadow: 0 0 12px rgba(var(--rgb), 0.5);
         animation: loaderPulse 2s ease-in-out infinite;
