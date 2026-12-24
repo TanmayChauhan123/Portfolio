@@ -887,6 +887,22 @@
         gap: 24px;
         perspective: 1100px;
       }
+      .profile-photo {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--a);
+        box-shadow: 0 0 10px rgba(var(--rgb), 0.35);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .logo:hover .profile-photo {
+        transform: scale(1.08);
+        box-shadow: 0 0 16px rgba(var(--rgb), 0.55);
+      }
       .pr {
         background: var(--card);
         border: 1px solid var(--line);
@@ -2114,18 +2130,7 @@
     <nav>
       <div class="nb">
         <a href="#hero" class="logo" aria-label="Tanmay Chauhan, home">
-          <svg class="lm" viewBox="0 0 40 40" aria-hidden="true">
-            <defs>
-              <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" style="stop-color: var(--a)" />
-                <stop offset=".55" style="stop-color: var(--a2)" />
-                <stop offset="1" style="stop-color: var(--a3)" />
-              </linearGradient>
-            </defs>
-            <path class="hx" d="M20 2.5l15 8.6v17.8L20 37.5 5 28.9V11.1z" />
-            <path class="tt" pathLength="1" d="M12.5 14h15M20 14v12.5" />
-            <circle class="td" cx="20" cy="31" r="1.9" />
-          </svg>
+          <img src="./img.jpeg" alt="Tanmay Chauhan" class="profile-photo" />
           <span class="lt"
             ><b>Tanmay</b><small>Software Engineer</small></span
           ></a
