@@ -35,10 +35,7 @@
         ]
       }
     </script>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22><path d=%22M20 2.5l15 8.6v17.8L20 37.5 5 28.9V11.1z%22 fill=%22%230b0f14%22 stroke=%22%2334d399%22 stroke-width=%222.4%22/><path d=%22M12.5 14h15M20 14v12.5%22 stroke=%22%2322d3ee%22 stroke-width=%224%22 stroke-linecap=%22round%22 fill=%22none%22/></svg>"
-    />
+    <link rel="icon" type="image/jpeg" href="./img.jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -816,8 +813,8 @@
         height: 160%;
         max-width: none;
         object-fit: cover;
-        left: -24%;
-        top: -20%;
+        left: -30%;
+        top: -30%;
         border-radius: 0;
         transition: transform 0.3s ease;
       }
@@ -914,22 +911,7 @@
         gap: 24px;
         perspective: 1100px;
       }
-      .profile-photo {
-        width: 42px;
-        height: 42px;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 2px solid var(--a);
-        box-shadow: 0 0 10px rgba(var(--rgb), 0.35);
-        transition:
-          transform 0.3s ease,
-          box-shadow 0.3s ease;
-      }
 
-      .logo:hover .profile-photo {
-        transform: scale(1.08);
-        box-shadow: 0 0 16px rgba(var(--rgb), 0.55);
-      }
       .pr {
         background: var(--card);
         border: 1px solid var(--line);
@@ -2130,21 +2112,7 @@
     <a class="skip" href="#about">Skip to content</a>
     <div id="pre">
       <div>
-        <svg viewBox="0 0 40 40" aria-hidden="true">
-          <defs>
-            <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" style="stop-color: var(--a)" />
-              <stop offset=".55" style="stop-color: var(--a2)" />
-              <stop offset="1" style="stop-color: var(--a3)" />
-            </linearGradient>
-          </defs>
-          <path
-            class="hx2"
-            pathLength="1"
-            d="M20 2.5l15 8.6v17.8L20 37.5 5 28.9V11.1z"
-          />
-          <path class="tt2" pathLength="1" d="M12.5 14h15M20 14v12.5" />
-        </svg>
+        <img src="./img.jpeg" alt="Tanmay Chauhan" class="loader-photo" />
         <p>Loading portfolio</p>
       </div>
     </div>
