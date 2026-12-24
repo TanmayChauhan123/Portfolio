@@ -1343,10 +1343,22 @@
       #pre > div {
         text-align: center;
       }
-      #pre svg {
-        width: 104px;
-        height: 104px;
-        filter: drop-shadow(0 0 20px rgba(var(--rgb), 0.5));
+      #pre .loader-photo {
+        display: block;
+        width: 55px;
+        height: 55px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+        border: 2px solid var(--a);
+        box-shadow: 0 0 12px rgba(var(--rgb), 0.5);
+        animation: loaderPulse 2s ease-in-out infinite;
+      }
+
+      @keyframes loaderPulse {
+        50% {
+          transform: scale(1.08);
+        }
       }
       #pre p {
         font: 0.72rem var(--mono);
