@@ -798,6 +798,33 @@
         text-align: center;
         transition: 0.3s;
       }
+
+      .profile-photo-frame {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        overflow: hidden;
+        position: relative;
+        flex-shrink: 0;
+        border: 2px solid var(--a);
+        box-shadow: 0 0 12px rgba(var(--rgb), 0.45);
+      }
+
+      .profile-photo {
+        position: absolute;
+        width: 150%;
+        height: 150%;
+        max-width: none;
+        object-fit: cover;
+        left: -25%;
+        top: -25%;
+        border-radius: 50%;
+        transition: transform 0.3s ease;
+      }
+
+      .logo:hover .profile-photo {
+        transform: scale(1.08);
+      }
       .stat:hover {
         border-color: var(--a);
         transform: translateY(-6px);
@@ -2130,7 +2157,9 @@
     <nav>
       <div class="nb">
         <a href="#hero" class="logo" aria-label="Tanmay Chauhan, home">
-          <img src="./img.jpeg" alt="Tanmay Chauhan" class="profile-photo" />
+          <div class="profile-photo-frame">
+            <img src="./img.jpeg" alt="Tanmay Chauhan" class="profile-photo" />
+          </div>
           <span class="lt"
             ><b>Tanmay</b><small>Software Engineer</small></span
           ></a
